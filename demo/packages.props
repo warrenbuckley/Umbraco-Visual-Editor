@@ -1,0 +1,15 @@
+<Project>
+  <!-- The NuGet packages this demo installs: the package itself, plus anything its demo needs (a starter kit, say). -->
+  <ItemGroup>
+    <!-- The Clean starter kit gives the Visual Editor a real site to edit: templates, Block List content, styles. -->
+    <PackageReference Include="Clean" Version="7.0.8" />
+    <PackageReference Include="Arjo.UmbracoVisualEditor" Version="17.1.0" />
+    <!-- Clean's templates use ModelsBuilder models, so the demo builds them in memory and compiles views as it runs
+         (ModelsMode InMemoryAuto in site/appsettings.Demo.json), as the package's own test site does. -->
+    <PackageReference Include="Umbraco.Cms.DevelopmentMode.Backoffice" Version="17.8.2" />
+  </ItemGroup>
+  <PropertyGroup>
+    <RazorCompileOnBuild>false</RazorCompileOnBuild>
+    <RazorCompileOnPublish>false</RazorCompileOnPublish>
+  </PropertyGroup>
+</Project>

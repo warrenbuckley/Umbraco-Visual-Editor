@@ -1,0 +1,22 @@
+{
+  "package": {
+    "id": "Arjo.UmbracoVisualEditor",
+    "name": "Umbraco Visual Editor",
+    "version": "17.1.0",
+    "docs": "https://github.com/arjo-dev/Umbraco-Visual-Editor"
+  },
+  "extensionMatch": "VisualEditor",
+  "adds": [
+    { "label": "A Visual editor tab on every page that has a template", "path": "/umbraco/section/content" },
+    { "label": "Edit text and rich text in place, on the page itself", "path": "/umbraco/section/content" },
+    { "label": "Select, move, add, duplicate and delete blocks on the page", "path": "/umbraco/section/content" },
+    { "label": "Umbraco's own property editors in a side panel beside the page", "path": "/umbraco/section/content" },
+    { "label": "A choice of which tab documents open on, in your user profile", "path": "/umbraco/section/content" }
+  ],
+  "tryThis": [
+    "Open Home in the content tree, then switch to the Visual editor tab",
+    "Click a heading on the page and type to change it",
+    "Select a block, then move or duplicate it",
+    "Save and publish, then open the page to see your change live"
+  ]
+}
