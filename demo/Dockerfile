@@ -1,4 +1,3 @@
-# syntax=docker/dockerfile:1
 # Try it live demo image. The same file in every package: copy it into your repo's demo/ folder unchanged.
 # Build from your repo's root (see AUTHORING.md in the Try it live repo):
 #   docker build -f demo/Dockerfile -t <your-registry>/<package>-demo:<version> .
